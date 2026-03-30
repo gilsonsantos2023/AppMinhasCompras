@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppMinhasCompras.Views.NovoProduto"
+             Title="Novo Produto">
+
+    <VerticalStackLayout Spacing="15" Padding="20">
+        <Entry x:Name="txt_descricao" Placeholder="Descrição do produto" />
+        <Entry x:Name="txt_quantidade" Placeholder="Quantidade" Keyboard="Numeric" />
+        <Entry x:Name="txt_preco" Placeholder="Preço" Keyboard="Numeric" />
+
+        <Button Text="Salvar Produto" Clicked="Button_Clicked" 
+                BackgroundColor="Purple" TextColor="White" />
+    </VerticalStackLayout>
+
+</ContentPage>
